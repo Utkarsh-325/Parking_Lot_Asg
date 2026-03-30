@@ -1,0 +1,1 @@
+enum TicketStatus { ACTIVE, PAID, LOST }

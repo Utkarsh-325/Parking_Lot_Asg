@@ -1,0 +1,1 @@
+enum SpotType { MOTORCYCLE, COMPACT, LARGE }
